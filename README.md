@@ -67,10 +67,33 @@ doc-summariser/
     └── policy-papers.md             the change, the catch, "shall" vs "may", draft vs law
 ```
 
-## Installing the skill
+## Install
 
-Download `doc-summariser.skill` and install it in Claude Code or Claude.ai. It loads whenever you
-bring in a long legal or policy document and ask for a summary.
+Pick whichever suits you. Once installed, the skill loads whenever you bring in a long legal or
+policy document and ask for a summary.
+
+**1. Clone into your Claude Code skills folder** — the repo becomes the skill:
+
+```bash
+git clone https://github.com/PDLAB-me/Skills-For-Journalist-By-Sandeep-Amar-Document-Summariser.git ~/.claude/skills/doc-summariser
+```
+
+Restart Claude Code and it's available. (The folder name `doc-summariser` is what matters, not the
+long repo name.)
+
+**2. Install the packaged `.skill` file** — no terminal needed:
+
+Download **`doc-summariser.skill`** from this repo, open it in Claude Code or Claude.ai, and click
+**Save skill**. Best for non-technical users.
+
+**3. One command via the marketplace** — the smoothest option:
+
+```
+/plugin marketplace add PDLAB-me/Skills-For-Journalist-By-Sandeep-Amar
+/plugin install doc-summariser@sandeep-amar
+```
+
+Then run `/reload-plugins` to activate it in the current session.
 
 ---
 
